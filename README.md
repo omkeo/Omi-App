@@ -1,8 +1,4 @@
-Got it 👍 Here’s a simple **README.md** for your project so that anyone can understand how to deploy your **OmkarApp** on Tomcat in AWS.
 
----
-
-```markdown
 # OmkarApp - Welcome to Omkar's Cloud Journey 🚀
 
 This is a simple Java web application (JSP-based) that displays a welcome page:  
@@ -91,13 +87,3 @@ Developed by **Omkar Gunjal**
 
 ---
 
-## 📜 License
-
-This project is open-source. You can use and modify it freely for learning purposes.
-
-```
-
----
-
-Do you want me to also generate a **ready-to-use `README.md` file** (so you can directly upload it to GitHub along with your code)?
-```
